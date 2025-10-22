@@ -1,3 +1,4 @@
 This is another data ingestion file
 
 adding more texts for the newly created feature_branch2
+adding text to check if it gets merged to the master branch or not.
